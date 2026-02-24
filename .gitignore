@@ -1,0 +1,26 @@
+# DATASET
+data/
+
+# MODELS
+models/
+*.pth
+*.pt
+*.ckpt
+
+# OUTPUTS
+outputs/
+
+# ENV
+venv/
+.env
+
+# PYTHON
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
